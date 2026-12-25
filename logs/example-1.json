@@ -1,0 +1,1994 @@
+[
+  {
+    "type": "question",
+    "text": "Find AI engineer jobs in India at Anthropic, OpenAI, Databricks, Sarvam AI and LangChain. Score them against my CV, read the best one and save it.",
+    "at": "2026-12-25T15:36:24.833Z"
+  },
+  {
+    "type": "llm_call",
+    "iteration": 1,
+    "messagesSent": 1,
+    "request": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Find AI engineer jobs in India at Anthropic, OpenAI, Databricks, Sarvam AI and LangChain. Score them against my CV, read the best one and save it."
+          }
+        ]
+      }
+    ],
+    "at": "2026-12-25T15:36:24.833Z"
+  },
+  {
+    "type": "thought",
+    "iteration": 1,
+    "text": "**Strategic Search Initiation**\n\nI need to begin by searching for open \"AI engineer\" positions in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to build our target list for CV matching.",
+    "at": "2026-12-25T15:36:29.962Z"
+  },
+  {
+    "type": "says",
+    "iteration": 1,
+    "text": "I will search for AI engineer openings in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to see what's currently available.",
+    "at": "2026-12-25T15:36:29.962Z"
+  },
+  {
+    "type": "tool_call",
+    "iteration": 1,
+    "name": "search_jobs",
+    "args": {
+      "country": "India",
+      "role": "AI engineer",
+      "companies": [
+        "Anthropic",
+        "OpenAI",
+        "Databricks",
+        "Sarvam AI",
+        "LangChain"
+      ]
+    },
+    "at": "2026-12-25T15:36:29.962Z"
+  },
+  {
+    "type": "tool_result",
+    "iteration": 1,
+    "name": "search_jobs",
+    "result": {
+      "companies_searched": 5,
+      "openings_checked": 2479,
+      "matching_openings": 8,
+      "matches_per_company": {
+        "Databricks": 4,
+        "Sarvam AI": 3,
+        "OpenAI": 1
+      },
+      "jobs_listed_below": 8,
+      "jobs": [
+        {
+          "job_id": "J1",
+          "title": "AI Engineer, AI FDE",
+          "company": "Databricks",
+          "location": "Bengaluru, India",
+          "posted": "2026-12-11",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
+        },
+        {
+          "job_id": "J2",
+          "title": "Applied AI Engineer",
+          "company": "OpenAI",
+          "location": "Delhi, India, Mumbai, India, Bangalore - Remote (Remote)",
+          "posted": "2026-12-03",
+          "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a"
+        },
+        {
+          "job_id": "J3",
+          "title": "Software Development Engineer 3, AI & Application Security",
+          "company": "Sarvam AI",
+          "location": "Bengaluru",
+          "posted": "2026-12-02",
+          "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91"
+        },
+        {
+          "job_id": "J4",
+          "title": "Evergreen - AI Engineer, AI FDE",
+          "company": "Databricks",
+          "location": "Mumbai, India",
+          "posted": "2026-12-11",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
+        },
+        {
+          "job_id": "J5",
+          "title": "Platform Engineer, AI Infrastructure",
+          "company": "Sarvam AI",
+          "location": "Bengaluru, Chennai",
+          "posted": "2026-06-29",
+          "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2"
+        },
+        {
+          "job_id": "J6",
+          "title": "Staff Software Engineer- Databricks AI",
+          "company": "Databricks",
+          "location": "Bengaluru, India",
+          "posted": "2026-11-02",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002"
+        },
+        {
+          "job_id": "J7",
+          "title": "Machine Learning Operations Engineer",
+          "company": "Sarvam AI",
+          "location": "Delhi",
+          "posted": "2026-04-17",
+          "url": "https://jobs.ashbyhq.com/sarvam/e7f783e8-6378-4158-97d5-48a397a91698"
+        },
+        {
+          "job_id": "J8",
+          "title": "Senior ML & AI Technical Solutions Engineer ",
+          "company": "Databricks",
+          "location": "Bengaluru, India",
+          "posted": "2025-02-05",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002"
+        }
+      ]
+    },
+    "at": "2026-12-25T15:36:30.916Z"
+  },
+  {
+    "type": "llm_call",
+    "iteration": 2,
+    "messagesSent": 3,
+    "request": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Find AI engineer jobs in India at Anthropic, OpenAI, Databricks, Sarvam AI and LangChain. Score them against my CV, read the best one and save it."
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Strategic Search Initiation**\n\nI need to begin by searching for open \"AI engineer\" positions in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to build our target list for CV matching.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will search for AI engineer openings in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to see what's currently available."
+          },
+          {
+            "functionCall": {
+              "name": "search_jobs",
+              "args": {
+                "country": "India",
+                "role": "AI engineer",
+                "companies": [
+                  "Anthropic",
+                  "OpenAI",
+                  "Databricks",
+                  "Sarvam AI",
+                  "LangChain"
+                ]
+              },
+              "id": "call_6734545109923825381"
+            },
+            "thoughtSignature": "EsMFCsAFAVjVB3tDLFSNawBc/vi844xnLU4mGAACcxpRlx6ZBDm1O5ROtq/q9U+pNG9Vger7k8ztZunsaiGAMnQG63YLLDt656EzScZQwOx6FXgaRrZ1e/ycUvp3aWr9YIBnEQalXJzo3OwcJ58mvPwNL9m41Y2bAGUA/lbFNLoVArFX7cxJD7jhs7ZvdlLa7fpOsRMUvyytXDw8aLe+s7vPEviiXkLbd7fP6ZBqiuBnOeKfYHR4bmghpSAszmGbo7xhBgMeVJTnoDKyIgdJ+7HKHg75do28gSOtacJ7KjCQzOUP3RZzjaPI0x5qI5PRJJZ4ViM9u5cxf00GF4sLu6g6QXdGjdIZt1ZYjgvu+FrpfTFUIPATcNwzvKJ0H/FI0o/NPGS7dfqv+BxpdzlE+hsRo9ZNFYZg9HRkjf/WJuVg3CXwlMMDHK8Ag1xJSzLlkt/feR2PX0Xws21cei/y6MZ8tUU7T7c521LDsbTN+tp214wkFOymuNZVIyv7LowCtdj8C/cpGZO8PomxRIVKuLYSUj+weh9D1rSbnfyJkrIV8XYuYWzjme8DdsM3HQv8WFbbulFiFqBhvGBT4Dx97Xd/r2yUqmmqGM9EMxvqxHa0M9hM99FMg3FHSG+TM6isaqDq99cAGpx1okVWlHyxR7iRg5wvtQg7fHXOXiVJLZkVHW4YlTG7A5B0t3WAN9j97hdMQpratiJEaz+Ek1LohaB8OYZk65Q534vG6l1OsC0phl2f4EJQXioP7y3/in3GVnuBaR015l4YUYgVpNlK5FczzhEk8IV5GOgiI5Qfr055Qr6ug3PVY9uIElWbKmWuu4KMQtUBCNMFYFEB6qlNBT5ktzp6deHVehecidkJ+HNkk6Xo+6wiQ2CGib+AS4vfKUdBlBGZ/Nq7Z4vYreiwl021jMxwKVsE1nosgEmTDqs3ZArOyFc="
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_6734545109923825381",
+              "name": "search_jobs",
+              "response": {
+                "companies_searched": 5,
+                "openings_checked": 2479,
+                "matching_openings": 8,
+                "matches_per_company": {
+                  "Databricks": 4,
+                  "Sarvam AI": 3,
+                  "OpenAI": 1
+                },
+                "jobs_listed_below": 8,
+                "jobs": [
+                  {
+                    "job_id": "J1",
+                    "title": "AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2026-12-11",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
+                  },
+                  {
+                    "job_id": "J2",
+                    "title": "Applied AI Engineer",
+                    "company": "OpenAI",
+                    "location": "Delhi, India, Mumbai, India, Bangalore - Remote (Remote)",
+                    "posted": "2026-12-03",
+                    "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a"
+                  },
+                  {
+                    "job_id": "J3",
+                    "title": "Software Development Engineer 3, AI & Application Security",
+                    "company": "Sarvam AI",
+                    "location": "Bengaluru",
+                    "posted": "2026-12-02",
+                    "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91"
+                  },
+                  {
+                    "job_id": "J4",
+                    "title": "Evergreen - AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "location": "Mumbai, India",
+                    "posted": "2026-12-11",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
+                  },
+                  {
+                    "job_id": "J5",
+                    "title": "Platform Engineer, AI Infrastructure",
+                    "company": "Sarvam AI",
+                    "location": "Bengaluru, Chennai",
+                    "posted": "2026-06-29",
+                    "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2"
+                  },
+                  {
+                    "job_id": "J6",
+                    "title": "Staff Software Engineer- Databricks AI",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2026-11-02",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002"
+                  },
+                  {
+                    "job_id": "J7",
+                    "title": "Machine Learning Operations Engineer",
+                    "company": "Sarvam AI",
+                    "location": "Delhi",
+                    "posted": "2026-04-17",
+                    "url": "https://jobs.ashbyhq.com/sarvam/e7f783e8-6378-4158-97d5-48a397a91698"
+                  },
+                  {
+                    "job_id": "J8",
+                    "title": "Senior ML & AI Technical Solutions Engineer ",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2025-02-05",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "at": "2026-12-25T15:36:30.917Z"
+  },
+  {
+    "type": "thought",
+    "iteration": 2,
+    "text": "**Evaluating and Processing My Job Options**\n\nI need to process a total of eight jobs, labeled J1 through J8. Based on the user's instructions, my objective is to systematically score each of these positions against their CV using the `match_cv` tool. Once I have the scores, I will identify the highest-ranking job, thoroughly read through the details of that best-matching position, and finally save it for the user.",
+    "at": "2026-12-25T15:36:32.554Z"
+  },
+  {
+    "type": "says",
+    "iteration": 2,
+    "text": "I will match the found jobs against your CV to evaluate which ones are the best fit.",
+    "at": "2026-12-25T15:36:32.555Z"
+  },
+  {
+    "type": "tool_call",
+    "iteration": 2,
+    "name": "match_cv",
+    "args": {
+      "job_ids": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "J8"
+      ]
+    },
+    "at": "2026-12-25T15:36:32.555Z"
+  },
+  {
+    "type": "tool_result",
+    "iteration": 2,
+    "name": "match_cv",
+    "result": {
+      "results": [
+        {
+          "job_id": "J2",
+          "title": "Applied AI Engineer",
+          "company": "OpenAI",
+          "score": 33,
+          "matched_skills": [
+            "python",
+            "javascript"
+          ],
+          "missing_skills": [
+            "typescript",
+            "machine learning",
+            "agents",
+            "observability"
+          ]
+        },
+        {
+          "job_id": "J3",
+          "title": "Software Development Engineer 3, AI & Application Security",
+          "company": "Sarvam AI",
+          "score": 27,
+          "matched_skills": [
+            "python",
+            "java",
+            "llm"
+          ],
+          "missing_skills": [
+            "typescript",
+            "machine learning",
+            "rag",
+            "fine-tuning",
+            "agents",
+            "mcp",
+            "evals",
+            "cybersecurity"
+          ]
+        },
+        {
+          "job_id": "J7",
+          "title": "Machine Learning Operations Engineer",
+          "company": "Sarvam AI",
+          "score": 25,
+          "matched_skills": [
+            "python",
+            "llm",
+            "docker"
+          ],
+          "missing_skills": [
+            "machine learning",
+            "fine-tuning",
+            "mlops",
+            "data pipelines",
+            "kubernetes",
+            "ci/cd",
+            "observability",
+            "a/b testing",
+            "ux"
+          ]
+        },
+        {
+          "job_id": "J6",
+          "title": "Staff Software Engineer- Databricks AI",
+          "company": "Databricks",
+          "score": 21,
+          "matched_skills": [
+            "java",
+            "llm",
+            "docker"
+          ],
+          "missing_skills": [
+            "scala",
+            "machine learning",
+            "agents",
+            "mlops",
+            "databricks",
+            "distributed systems",
+            "system design",
+            "aws",
+            "gcp",
+            "azure",
+            "kubernetes"
+          ]
+        },
+        {
+          "job_id": "J8",
+          "title": "Senior ML & AI Technical Solutions Engineer ",
+          "company": "Databricks",
+          "score": 20,
+          "matched_skills": [
+            "python",
+            "java",
+            "generative ai",
+            "llm",
+            "prompt engineering"
+          ],
+          "missing_skills": [
+            "scala",
+            "machine learning",
+            "deep learning",
+            "nlp",
+            "rag",
+            "agents",
+            "langchain",
+            "langgraph",
+            "mcp",
+            "embeddings",
+            "mlops",
+            "spark",
+            "databricks",
+            "data engineering",
+            "data pipelines",
+            "distributed systems",
+            "aws",
+            "gcp",
+            "azure",
+            "observability"
+          ]
+        },
+        {
+          "job_id": "J5",
+          "title": "Platform Engineer, AI Infrastructure",
+          "company": "Sarvam AI",
+          "score": 17,
+          "matched_skills": [
+            "python"
+          ],
+          "missing_skills": [
+            "machine learning",
+            "fine-tuning",
+            "kubernetes",
+            "terraform",
+            "observability"
+          ]
+        },
+        {
+          "job_id": "J1",
+          "title": "AI Engineer, AI FDE",
+          "company": "Databricks",
+          "score": 11,
+          "matched_skills": [
+            "generative ai",
+            "llm"
+          ],
+          "missing_skills": [
+            "machine learning",
+            "rag",
+            "fine-tuning",
+            "agents",
+            "langchain",
+            "transformers",
+            "pytorch",
+            "scikit-learn",
+            "pandas",
+            "mlops",
+            "statistics",
+            "data science",
+            "spark",
+            "databricks",
+            "aws",
+            "gcp",
+            "azure"
+          ]
+        },
+        {
+          "job_id": "J4",
+          "title": "Evergreen - AI Engineer, AI FDE",
+          "company": "Databricks",
+          "score": 6,
+          "matched_skills": [
+            "generative ai"
+          ],
+          "missing_skills": [
+            "machine learning",
+            "rag",
+            "fine-tuning",
+            "agents",
+            "langchain",
+            "transformers",
+            "pytorch",
+            "scikit-learn",
+            "pandas",
+            "statistics",
+            "data science",
+            "spark",
+            "databricks",
+            "aws",
+            "gcp",
+            "azure"
+          ]
+        }
+      ],
+      "missing_skill_counts": {
+        "machine learning": 8,
+        "agents": 6,
+        "fine-tuning": 5,
+        "observability": 4,
+        "rag": 4,
+        "mlops": 4,
+        "databricks": 4,
+        "aws": 4,
+        "gcp": 4,
+        "azure": 4,
+        "kubernetes": 3,
+        "langchain": 3,
+        "spark": 3,
+        "typescript": 2,
+        "mcp": 2,
+        "data pipelines": 2,
+        "scala": 2,
+        "distributed systems": 2,
+        "transformers": 2,
+        "pytorch": 2,
+        "scikit-learn": 2,
+        "pandas": 2,
+        "statistics": 2,
+        "data science": 2,
+        "evals": 1,
+        "cybersecurity": 1,
+        "ci/cd": 1,
+        "a/b testing": 1,
+        "ux": 1,
+        "system design": 1,
+        "deep learning": 1,
+        "nlp": 1,
+        "langgraph": 1,
+        "embeddings": 1,
+        "data engineering": 1,
+        "terraform": 1
+      }
+    },
+    "at": "2026-12-25T15:36:32.557Z"
+  },
+  {
+    "type": "llm_call",
+    "iteration": 3,
+    "messagesSent": 5,
+    "request": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Find AI engineer jobs in India at Anthropic, OpenAI, Databricks, Sarvam AI and LangChain. Score them against my CV, read the best one and save it."
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Strategic Search Initiation**\n\nI need to begin by searching for open \"AI engineer\" positions in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to build our target list for CV matching.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will search for AI engineer openings in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to see what's currently available."
+          },
+          {
+            "functionCall": {
+              "name": "search_jobs",
+              "args": {
+                "country": "India",
+                "role": "AI engineer",
+                "companies": [
+                  "Anthropic",
+                  "OpenAI",
+                  "Databricks",
+                  "Sarvam AI",
+                  "LangChain"
+                ]
+              },
+              "id": "call_6734545109923825381"
+            },
+            "thoughtSignature": "EsMFCsAFAVjVB3tDLFSNawBc/vi844xnLU4mGAACcxpRlx6ZBDm1O5ROtq/q9U+pNG9Vger7k8ztZunsaiGAMnQG63YLLDt656EzScZQwOx6FXgaRrZ1e/ycUvp3aWr9YIBnEQalXJzo3OwcJ58mvPwNL9m41Y2bAGUA/lbFNLoVArFX7cxJD7jhs7ZvdlLa7fpOsRMUvyytXDw8aLe+s7vPEviiXkLbd7fP6ZBqiuBnOeKfYHR4bmghpSAszmGbo7xhBgMeVJTnoDKyIgdJ+7HKHg75do28gSOtacJ7KjCQzOUP3RZzjaPI0x5qI5PRJJZ4ViM9u5cxf00GF4sLu6g6QXdGjdIZt1ZYjgvu+FrpfTFUIPATcNwzvKJ0H/FI0o/NPGS7dfqv+BxpdzlE+hsRo9ZNFYZg9HRkjf/WJuVg3CXwlMMDHK8Ag1xJSzLlkt/feR2PX0Xws21cei/y6MZ8tUU7T7c521LDsbTN+tp214wkFOymuNZVIyv7LowCtdj8C/cpGZO8PomxRIVKuLYSUj+weh9D1rSbnfyJkrIV8XYuYWzjme8DdsM3HQv8WFbbulFiFqBhvGBT4Dx97Xd/r2yUqmmqGM9EMxvqxHa0M9hM99FMg3FHSG+TM6isaqDq99cAGpx1okVWlHyxR7iRg5wvtQg7fHXOXiVJLZkVHW4YlTG7A5B0t3WAN9j97hdMQpratiJEaz+Ek1LohaB8OYZk65Q534vG6l1OsC0phl2f4EJQXioP7y3/in3GVnuBaR015l4YUYgVpNlK5FczzhEk8IV5GOgiI5Qfr055Qr6ug3PVY9uIElWbKmWuu4KMQtUBCNMFYFEB6qlNBT5ktzp6deHVehecidkJ+HNkk6Xo+6wiQ2CGib+AS4vfKUdBlBGZ/Nq7Z4vYreiwl021jMxwKVsE1nosgEmTDqs3ZArOyFc="
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_6734545109923825381",
+              "name": "search_jobs",
+              "response": {
+                "companies_searched": 5,
+                "openings_checked": 2479,
+                "matching_openings": 8,
+                "matches_per_company": {
+                  "Databricks": 4,
+                  "Sarvam AI": 3,
+                  "OpenAI": 1
+                },
+                "jobs_listed_below": 8,
+                "jobs": [
+                  {
+                    "job_id": "J1",
+                    "title": "AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2026-12-11",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
+                  },
+                  {
+                    "job_id": "J2",
+                    "title": "Applied AI Engineer",
+                    "company": "OpenAI",
+                    "location": "Delhi, India, Mumbai, India, Bangalore - Remote (Remote)",
+                    "posted": "2026-12-03",
+                    "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a"
+                  },
+                  {
+                    "job_id": "J3",
+                    "title": "Software Development Engineer 3, AI & Application Security",
+                    "company": "Sarvam AI",
+                    "location": "Bengaluru",
+                    "posted": "2026-12-02",
+                    "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91"
+                  },
+                  {
+                    "job_id": "J4",
+                    "title": "Evergreen - AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "location": "Mumbai, India",
+                    "posted": "2026-12-11",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
+                  },
+                  {
+                    "job_id": "J5",
+                    "title": "Platform Engineer, AI Infrastructure",
+                    "company": "Sarvam AI",
+                    "location": "Bengaluru, Chennai",
+                    "posted": "2026-06-29",
+                    "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2"
+                  },
+                  {
+                    "job_id": "J6",
+                    "title": "Staff Software Engineer- Databricks AI",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2026-11-02",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002"
+                  },
+                  {
+                    "job_id": "J7",
+                    "title": "Machine Learning Operations Engineer",
+                    "company": "Sarvam AI",
+                    "location": "Delhi",
+                    "posted": "2026-04-17",
+                    "url": "https://jobs.ashbyhq.com/sarvam/e7f783e8-6378-4158-97d5-48a397a91698"
+                  },
+                  {
+                    "job_id": "J8",
+                    "title": "Senior ML & AI Technical Solutions Engineer ",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2025-02-05",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Evaluating and Processing My Job Options**\n\nI need to process a total of eight jobs, labeled J1 through J8. Based on the user's instructions, my objective is to systematically score each of these positions against their CV using the `match_cv` tool. Once I have the scores, I will identify the highest-ranking job, thoroughly read through the details of that best-matching position, and finally save it for the user.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will match the found jobs against your CV to evaluate which ones are the best fit."
+          },
+          {
+            "functionCall": {
+              "name": "match_cv",
+              "args": {
+                "job_ids": [
+                  "J1",
+                  "J2",
+                  "J3",
+                  "J4",
+                  "J5",
+                  "J6",
+                  "J7",
+                  "J8"
+                ]
+              },
+              "id": "call_13775522948330795293"
+            },
+            "thoughtSignature": "EsoCCscCAVjVB3uDTzfLrlFOBZjX5icFrxbLD7r0LFOAsL82kYnSMEEOeTYDoDTxRm4U2oXB9XhzVG+Y82HJAE4KCivNviV6T3xUYLd3Hyjiyfdnfcnfb/qxqg/hQ5xrfnqQXHjJhmcXL1EEi2OlctOTvsqprm/RWvkORztPwMLT4BhKONDPq5cNAx5gtRaY4G/qkHH8QHA1WlSDIvSEiWmIx/M/YanILYfobn9rRAiAm9eMZrhKuhmI0sTgMmdVfLraFXag+4aQtj9sVc/FtHvbc7dKAyCysz83t8+eh5yUP37JExYe6/z13n8w9nStmx54Wl3y3h/5Zopo9F3VAqhGBZu3wlMLgHInzGw+OVCDEtC7Zi9t8/R26WKGg4eRYItSEn9Zpb9NvfIDpk4WYhpGKdPqVQwzzw1O1gTBYMyQmdEdWPklcFO8VU4e"
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_13775522948330795293",
+              "name": "match_cv",
+              "response": {
+                "results": [
+                  {
+                    "job_id": "J2",
+                    "title": "Applied AI Engineer",
+                    "company": "OpenAI",
+                    "score": 33,
+                    "matched_skills": [
+                      "python",
+                      "javascript"
+                    ],
+                    "missing_skills": [
+                      "typescript",
+                      "machine learning",
+                      "agents",
+                      "observability"
+                    ]
+                  },
+                  {
+                    "job_id": "J3",
+                    "title": "Software Development Engineer 3, AI & Application Security",
+                    "company": "Sarvam AI",
+                    "score": 27,
+                    "matched_skills": [
+                      "python",
+                      "java",
+                      "llm"
+                    ],
+                    "missing_skills": [
+                      "typescript",
+                      "machine learning",
+                      "rag",
+                      "fine-tuning",
+                      "agents",
+                      "mcp",
+                      "evals",
+                      "cybersecurity"
+                    ]
+                  },
+                  {
+                    "job_id": "J7",
+                    "title": "Machine Learning Operations Engineer",
+                    "company": "Sarvam AI",
+                    "score": 25,
+                    "matched_skills": [
+                      "python",
+                      "llm",
+                      "docker"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "fine-tuning",
+                      "mlops",
+                      "data pipelines",
+                      "kubernetes",
+                      "ci/cd",
+                      "observability",
+                      "a/b testing",
+                      "ux"
+                    ]
+                  },
+                  {
+                    "job_id": "J6",
+                    "title": "Staff Software Engineer- Databricks AI",
+                    "company": "Databricks",
+                    "score": 21,
+                    "matched_skills": [
+                      "java",
+                      "llm",
+                      "docker"
+                    ],
+                    "missing_skills": [
+                      "scala",
+                      "machine learning",
+                      "agents",
+                      "mlops",
+                      "databricks",
+                      "distributed systems",
+                      "system design",
+                      "aws",
+                      "gcp",
+                      "azure",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "job_id": "J8",
+                    "title": "Senior ML & AI Technical Solutions Engineer ",
+                    "company": "Databricks",
+                    "score": 20,
+                    "matched_skills": [
+                      "python",
+                      "java",
+                      "generative ai",
+                      "llm",
+                      "prompt engineering"
+                    ],
+                    "missing_skills": [
+                      "scala",
+                      "machine learning",
+                      "deep learning",
+                      "nlp",
+                      "rag",
+                      "agents",
+                      "langchain",
+                      "langgraph",
+                      "mcp",
+                      "embeddings",
+                      "mlops",
+                      "spark",
+                      "databricks",
+                      "data engineering",
+                      "data pipelines",
+                      "distributed systems",
+                      "aws",
+                      "gcp",
+                      "azure",
+                      "observability"
+                    ]
+                  },
+                  {
+                    "job_id": "J5",
+                    "title": "Platform Engineer, AI Infrastructure",
+                    "company": "Sarvam AI",
+                    "score": 17,
+                    "matched_skills": [
+                      "python"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "fine-tuning",
+                      "kubernetes",
+                      "terraform",
+                      "observability"
+                    ]
+                  },
+                  {
+                    "job_id": "J1",
+                    "title": "AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "score": 11,
+                    "matched_skills": [
+                      "generative ai",
+                      "llm"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "rag",
+                      "fine-tuning",
+                      "agents",
+                      "langchain",
+                      "transformers",
+                      "pytorch",
+                      "scikit-learn",
+                      "pandas",
+                      "mlops",
+                      "statistics",
+                      "data science",
+                      "spark",
+                      "databricks",
+                      "aws",
+                      "gcp",
+                      "azure"
+                    ]
+                  },
+                  {
+                    "job_id": "J4",
+                    "title": "Evergreen - AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "score": 6,
+                    "matched_skills": [
+                      "generative ai"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "rag",
+                      "fine-tuning",
+                      "agents",
+                      "langchain",
+                      "transformers",
+                      "pytorch",
+                      "scikit-learn",
+                      "pandas",
+                      "statistics",
+                      "data science",
+                      "spark",
+                      "databricks",
+                      "aws",
+                      "gcp",
+                      "azure"
+                    ]
+                  }
+                ],
+                "missing_skill_counts": {
+                  "machine learning": 8,
+                  "agents": 6,
+                  "fine-tuning": 5,
+                  "observability": 4,
+                  "rag": 4,
+                  "mlops": 4,
+                  "databricks": 4,
+                  "aws": 4,
+                  "gcp": 4,
+                  "azure": 4,
+                  "kubernetes": 3,
+                  "langchain": 3,
+                  "spark": 3,
+                  "typescript": 2,
+                  "mcp": 2,
+                  "data pipelines": 2,
+                  "scala": 2,
+                  "distributed systems": 2,
+                  "transformers": 2,
+                  "pytorch": 2,
+                  "scikit-learn": 2,
+                  "pandas": 2,
+                  "statistics": 2,
+                  "data science": 2,
+                  "evals": 1,
+                  "cybersecurity": 1,
+                  "ci/cd": 1,
+                  "a/b testing": 1,
+                  "ux": 1,
+                  "system design": 1,
+                  "deep learning": 1,
+                  "nlp": 1,
+                  "langgraph": 1,
+                  "embeddings": 1,
+                  "data engineering": 1,
+                  "terraform": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "at": "2026-12-25T15:36:32.558Z"
+  },
+  {
+    "type": "thought",
+    "iteration": 3,
+    "text": "**Analyzing the Top-Scoring Job Opportunity**\n\nSince job J2 (OpenAI - Applied AI Engineer) has achieved the highest score of 33, I am prioritizing it for a closer review per your instructions. I will now retrieve the full details for J2 so we can examine them and save the information accordingly.",
+    "at": "2026-12-25T15:36:34.118Z"
+  },
+  {
+    "type": "says",
+    "iteration": 3,
+    "text": "I will read the job details for the highest-scoring job (J2 at OpenAI) to review its requirements.",
+    "at": "2026-12-25T15:36:34.118Z"
+  },
+  {
+    "type": "tool_call",
+    "iteration": 3,
+    "name": "get_job_details",
+    "args": {
+      "job_id": "J2"
+    },
+    "at": "2026-12-25T15:36:34.118Z"
+  },
+  {
+    "type": "tool_result",
+    "iteration": 3,
+    "name": "get_job_details",
+    "result": {
+      "job_id": "J2",
+      "title": "Applied AI Engineer",
+      "company": "OpenAI",
+      "location": "Delhi, India, Mumbai, India, Bangalore - Remote (Remote)",
+      "posted": "2026-12-03",
+      "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
+      "skills_asked": [
+        "python",
+        "javascript",
+        "typescript",
+        "machine learning",
+        "agents",
+        "observability"
+      ],
+      "years_mentioned": [],
+      "description": "About the Team\n\nOpenAI’s Applied AI Engineering team helps organizations turn frontier AI capabilities into safe, reliable, and high-impact production systems. We work with customer executives, product and engineering teams, security leaders, and transformation teams to identify valuable opportunities, accelerate technical implementation, and scale what works. Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. We turn lessons from these deployments into better products and reusable patterns for customers everywhere.\n\n \n\nAbout the Role\n\nAs an Applied AI Engineer you will partner directly with leading organizations to design, build, and deploy AI systems that deliver measurable business outcomes. You will combine deep technical judgment, hands-on engineering, and customer leadership to take ambitious ideas from use-case selection and architecture through prototyping, evaluation, production launch, and scale. You will write and debug code, build evaluation systems, resolve complex integrations, and guide decisions involving model behavior, reliability, latency, cost, safety, security, governance, and operational readiness. Success is measured by production systems, sustained adoption, and meaningful customer impact—not simply activity or successful demonstrations. This is a rare opportunity to work on consequential real-world deployments at the frontier of AI while directly influencing how OpenAI’s products evolve.\n\n\n\nThis role can be based in Mumbai or Bangalore. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees\n\n\n\nIn this role, you will:\n\n - Partner directly with enterprise customers to identify high-value opportunities and translate them into technical architectures, implementation plans, evaluation strategies, and measurable success criteria.\n\n - Design, build, and deploy AI systems that solve important customer problems and produce measurable business outcomes.\n\n - Work hands-on in code to build prototypes, evaluation harnesses, reference implementations, integrations, and production accelerators.\n\n - Make sound technical decisions across models, agents, retrieval, tools, data, reliability, observability, latency, cost, safety, security, and governance.\n\n - Diagnose complex implementation challenges, reproduce failures, test hypotheses, and drive blockers toward resolution.\n\n - Help customers progress from promising prototypes to reliable production systems, sustained adoption, and scaled impact.\n\n - Partner closely with customer engineering teams and OpenAI Product, Research, Engineering, Security, and go-to-market teams, translating deployment experience into high-signal product feedback.\n\n - Create reusable architectures, tooling, playbooks, and technical guidance that accelerate future enterprise deployments.\n\n \n\nYou’ll thrive in this role if you:\n\n - Have a demonstrated track record of designing, building, and delivering AI or machine-learning systems in enterprise environments, including taking systems from prototype to production. Relevant backgrounds may include applied AI or ML engineering, forward-deployed engineering, software engineering, customer engineering, solutions architecture, or technical consulting.\n\n - Can point to substantial personal contributions in code, architecture, evaluation, debugging, or production engineering—not only program or stakeholder management.\n\n - Are highly proficient in Python and comfortable working across an AI application stack; experience with JavaScript, TypeScript, or another relevant language is valuable.\n\n - Understand how to evaluate AI systems systematically using representative data, graders, production signals, and human judgment.\n\n - Have navigated enterprise production requirements such as integrations, reliability, observability, securi"
+    },
+    "at": "2026-12-25T15:36:34.120Z"
+  },
+  {
+    "type": "llm_call",
+    "iteration": 4,
+    "messagesSent": 7,
+    "request": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Find AI engineer jobs in India at Anthropic, OpenAI, Databricks, Sarvam AI and LangChain. Score them against my CV, read the best one and save it."
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Strategic Search Initiation**\n\nI need to begin by searching for open \"AI engineer\" positions in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to build our target list for CV matching.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will search for AI engineer openings in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to see what's currently available."
+          },
+          {
+            "functionCall": {
+              "name": "search_jobs",
+              "args": {
+                "country": "India",
+                "role": "AI engineer",
+                "companies": [
+                  "Anthropic",
+                  "OpenAI",
+                  "Databricks",
+                  "Sarvam AI",
+                  "LangChain"
+                ]
+              },
+              "id": "call_6734545109923825381"
+            },
+            "thoughtSignature": "EsMFCsAFAVjVB3tDLFSNawBc/vi844xnLU4mGAACcxpRlx6ZBDm1O5ROtq/q9U+pNG9Vger7k8ztZunsaiGAMnQG63YLLDt656EzScZQwOx6FXgaRrZ1e/ycUvp3aWr9YIBnEQalXJzo3OwcJ58mvPwNL9m41Y2bAGUA/lbFNLoVArFX7cxJD7jhs7ZvdlLa7fpOsRMUvyytXDw8aLe+s7vPEviiXkLbd7fP6ZBqiuBnOeKfYHR4bmghpSAszmGbo7xhBgMeVJTnoDKyIgdJ+7HKHg75do28gSOtacJ7KjCQzOUP3RZzjaPI0x5qI5PRJJZ4ViM9u5cxf00GF4sLu6g6QXdGjdIZt1ZYjgvu+FrpfTFUIPATcNwzvKJ0H/FI0o/NPGS7dfqv+BxpdzlE+hsRo9ZNFYZg9HRkjf/WJuVg3CXwlMMDHK8Ag1xJSzLlkt/feR2PX0Xws21cei/y6MZ8tUU7T7c521LDsbTN+tp214wkFOymuNZVIyv7LowCtdj8C/cpGZO8PomxRIVKuLYSUj+weh9D1rSbnfyJkrIV8XYuYWzjme8DdsM3HQv8WFbbulFiFqBhvGBT4Dx97Xd/r2yUqmmqGM9EMxvqxHa0M9hM99FMg3FHSG+TM6isaqDq99cAGpx1okVWlHyxR7iRg5wvtQg7fHXOXiVJLZkVHW4YlTG7A5B0t3WAN9j97hdMQpratiJEaz+Ek1LohaB8OYZk65Q534vG6l1OsC0phl2f4EJQXioP7y3/in3GVnuBaR015l4YUYgVpNlK5FczzhEk8IV5GOgiI5Qfr055Qr6ug3PVY9uIElWbKmWuu4KMQtUBCNMFYFEB6qlNBT5ktzp6deHVehecidkJ+HNkk6Xo+6wiQ2CGib+AS4vfKUdBlBGZ/Nq7Z4vYreiwl021jMxwKVsE1nosgEmTDqs3ZArOyFc="
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_6734545109923825381",
+              "name": "search_jobs",
+              "response": {
+                "companies_searched": 5,
+                "openings_checked": 2479,
+                "matching_openings": 8,
+                "matches_per_company": {
+                  "Databricks": 4,
+                  "Sarvam AI": 3,
+                  "OpenAI": 1
+                },
+                "jobs_listed_below": 8,
+                "jobs": [
+                  {
+                    "job_id": "J1",
+                    "title": "AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2026-12-11",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
+                  },
+                  {
+                    "job_id": "J2",
+                    "title": "Applied AI Engineer",
+                    "company": "OpenAI",
+                    "location": "Delhi, India, Mumbai, India, Bangalore - Remote (Remote)",
+                    "posted": "2026-12-03",
+                    "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a"
+                  },
+                  {
+                    "job_id": "J3",
+                    "title": "Software Development Engineer 3, AI & Application Security",
+                    "company": "Sarvam AI",
+                    "location": "Bengaluru",
+                    "posted": "2026-12-02",
+                    "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91"
+                  },
+                  {
+                    "job_id": "J4",
+                    "title": "Evergreen - AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "location": "Mumbai, India",
+                    "posted": "2026-12-11",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
+                  },
+                  {
+                    "job_id": "J5",
+                    "title": "Platform Engineer, AI Infrastructure",
+                    "company": "Sarvam AI",
+                    "location": "Bengaluru, Chennai",
+                    "posted": "2026-06-29",
+                    "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2"
+                  },
+                  {
+                    "job_id": "J6",
+                    "title": "Staff Software Engineer- Databricks AI",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2026-11-02",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002"
+                  },
+                  {
+                    "job_id": "J7",
+                    "title": "Machine Learning Operations Engineer",
+                    "company": "Sarvam AI",
+                    "location": "Delhi",
+                    "posted": "2026-04-17",
+                    "url": "https://jobs.ashbyhq.com/sarvam/e7f783e8-6378-4158-97d5-48a397a91698"
+                  },
+                  {
+                    "job_id": "J8",
+                    "title": "Senior ML & AI Technical Solutions Engineer ",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2025-02-05",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Evaluating and Processing My Job Options**\n\nI need to process a total of eight jobs, labeled J1 through J8. Based on the user's instructions, my objective is to systematically score each of these positions against their CV using the `match_cv` tool. Once I have the scores, I will identify the highest-ranking job, thoroughly read through the details of that best-matching position, and finally save it for the user.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will match the found jobs against your CV to evaluate which ones are the best fit."
+          },
+          {
+            "functionCall": {
+              "name": "match_cv",
+              "args": {
+                "job_ids": [
+                  "J1",
+                  "J2",
+                  "J3",
+                  "J4",
+                  "J5",
+                  "J6",
+                  "J7",
+                  "J8"
+                ]
+              },
+              "id": "call_13775522948330795293"
+            },
+            "thoughtSignature": "EsoCCscCAVjVB3uDTzfLrlFOBZjX5icFrxbLD7r0LFOAsL82kYnSMEEOeTYDoDTxRm4U2oXB9XhzVG+Y82HJAE4KCivNviV6T3xUYLd3Hyjiyfdnfcnfb/qxqg/hQ5xrfnqQXHjJhmcXL1EEi2OlctOTvsqprm/RWvkORztPwMLT4BhKONDPq5cNAx5gtRaY4G/qkHH8QHA1WlSDIvSEiWmIx/M/YanILYfobn9rRAiAm9eMZrhKuhmI0sTgMmdVfLraFXag+4aQtj9sVc/FtHvbc7dKAyCysz83t8+eh5yUP37JExYe6/z13n8w9nStmx54Wl3y3h/5Zopo9F3VAqhGBZu3wlMLgHInzGw+OVCDEtC7Zi9t8/R26WKGg4eRYItSEn9Zpb9NvfIDpk4WYhpGKdPqVQwzzw1O1gTBYMyQmdEdWPklcFO8VU4e"
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_13775522948330795293",
+              "name": "match_cv",
+              "response": {
+                "results": [
+                  {
+                    "job_id": "J2",
+                    "title": "Applied AI Engineer",
+                    "company": "OpenAI",
+                    "score": 33,
+                    "matched_skills": [
+                      "python",
+                      "javascript"
+                    ],
+                    "missing_skills": [
+                      "typescript",
+                      "machine learning",
+                      "agents",
+                      "observability"
+                    ]
+                  },
+                  {
+                    "job_id": "J3",
+                    "title": "Software Development Engineer 3, AI & Application Security",
+                    "company": "Sarvam AI",
+                    "score": 27,
+                    "matched_skills": [
+                      "python",
+                      "java",
+                      "llm"
+                    ],
+                    "missing_skills": [
+                      "typescript",
+                      "machine learning",
+                      "rag",
+                      "fine-tuning",
+                      "agents",
+                      "mcp",
+                      "evals",
+                      "cybersecurity"
+                    ]
+                  },
+                  {
+                    "job_id": "J7",
+                    "title": "Machine Learning Operations Engineer",
+                    "company": "Sarvam AI",
+                    "score": 25,
+                    "matched_skills": [
+                      "python",
+                      "llm",
+                      "docker"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "fine-tuning",
+                      "mlops",
+                      "data pipelines",
+                      "kubernetes",
+                      "ci/cd",
+                      "observability",
+                      "a/b testing",
+                      "ux"
+                    ]
+                  },
+                  {
+                    "job_id": "J6",
+                    "title": "Staff Software Engineer- Databricks AI",
+                    "company": "Databricks",
+                    "score": 21,
+                    "matched_skills": [
+                      "java",
+                      "llm",
+                      "docker"
+                    ],
+                    "missing_skills": [
+                      "scala",
+                      "machine learning",
+                      "agents",
+                      "mlops",
+                      "databricks",
+                      "distributed systems",
+                      "system design",
+                      "aws",
+                      "gcp",
+                      "azure",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "job_id": "J8",
+                    "title": "Senior ML & AI Technical Solutions Engineer ",
+                    "company": "Databricks",
+                    "score": 20,
+                    "matched_skills": [
+                      "python",
+                      "java",
+                      "generative ai",
+                      "llm",
+                      "prompt engineering"
+                    ],
+                    "missing_skills": [
+                      "scala",
+                      "machine learning",
+                      "deep learning",
+                      "nlp",
+                      "rag",
+                      "agents",
+                      "langchain",
+                      "langgraph",
+                      "mcp",
+                      "embeddings",
+                      "mlops",
+                      "spark",
+                      "databricks",
+                      "data engineering",
+                      "data pipelines",
+                      "distributed systems",
+                      "aws",
+                      "gcp",
+                      "azure",
+                      "observability"
+                    ]
+                  },
+                  {
+                    "job_id": "J5",
+                    "title": "Platform Engineer, AI Infrastructure",
+                    "company": "Sarvam AI",
+                    "score": 17,
+                    "matched_skills": [
+                      "python"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "fine-tuning",
+                      "kubernetes",
+                      "terraform",
+                      "observability"
+                    ]
+                  },
+                  {
+                    "job_id": "J1",
+                    "title": "AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "score": 11,
+                    "matched_skills": [
+                      "generative ai",
+                      "llm"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "rag",
+                      "fine-tuning",
+                      "agents",
+                      "langchain",
+                      "transformers",
+                      "pytorch",
+                      "scikit-learn",
+                      "pandas",
+                      "mlops",
+                      "statistics",
+                      "data science",
+                      "spark",
+                      "databricks",
+                      "aws",
+                      "gcp",
+                      "azure"
+                    ]
+                  },
+                  {
+                    "job_id": "J4",
+                    "title": "Evergreen - AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "score": 6,
+                    "matched_skills": [
+                      "generative ai"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "rag",
+                      "fine-tuning",
+                      "agents",
+                      "langchain",
+                      "transformers",
+                      "pytorch",
+                      "scikit-learn",
+                      "pandas",
+                      "statistics",
+                      "data science",
+                      "spark",
+                      "databricks",
+                      "aws",
+                      "gcp",
+                      "azure"
+                    ]
+                  }
+                ],
+                "missing_skill_counts": {
+                  "machine learning": 8,
+                  "agents": 6,
+                  "fine-tuning": 5,
+                  "observability": 4,
+                  "rag": 4,
+                  "mlops": 4,
+                  "databricks": 4,
+                  "aws": 4,
+                  "gcp": 4,
+                  "azure": 4,
+                  "kubernetes": 3,
+                  "langchain": 3,
+                  "spark": 3,
+                  "typescript": 2,
+                  "mcp": 2,
+                  "data pipelines": 2,
+                  "scala": 2,
+                  "distributed systems": 2,
+                  "transformers": 2,
+                  "pytorch": 2,
+                  "scikit-learn": 2,
+                  "pandas": 2,
+                  "statistics": 2,
+                  "data science": 2,
+                  "evals": 1,
+                  "cybersecurity": 1,
+                  "ci/cd": 1,
+                  "a/b testing": 1,
+                  "ux": 1,
+                  "system design": 1,
+                  "deep learning": 1,
+                  "nlp": 1,
+                  "langgraph": 1,
+                  "embeddings": 1,
+                  "data engineering": 1,
+                  "terraform": 1
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Analyzing the Top-Scoring Job Opportunity**\n\nSince job J2 (OpenAI - Applied AI Engineer) has achieved the highest score of 33, I am prioritizing it for a closer review per your instructions. I will now retrieve the full details for J2 so we can examine them and save the information accordingly.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will read the job details for the highest-scoring job (J2 at OpenAI) to review its requirements."
+          },
+          {
+            "functionCall": {
+              "name": "get_job_details",
+              "args": {
+                "job_id": "J2"
+              },
+              "id": "call_3548359460512123300"
+            },
+            "thoughtSignature": "EskCCsYCAVjVB3vy1yK00sbbwq74x1BWq3Ttw/QFf1KvVabOmnFNPqTKXACconkXt0KciGnm/8BepvfM49q1yRm3bx3tC5In8bAc3OYcxweMDIp6jw86+ZSzxGY6LAjtdDphKihXgTD3ht2zlhl7NEhCdDNndOIDe91kWdk6qxjscjCE5VD1CQB0L/XYaqRmLzV98DyRdN8RD51bym2BdHjcExg5D3a7GogYwkKjbc4z67JiStFI6HdszIrYBnMRx4Z9YxQlcWzUSSYRVw0RUTEwPWdYZeGCdVm4Ca1FYRZBgFk8j8bWFNDny9ynlt80JqjQ6tC+5RowlQGYbQrXf6CR9raPkBNhw/ZSfFIO/105TGLb6BAog+7KpdTmDVwMp7ExfHVmTxKeRFi9PBz66Nw2ZgunSim/Fig/6aHCFhcSSahtRBsde3vosnk="
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_3548359460512123300",
+              "name": "get_job_details",
+              "response": {
+                "job_id": "J2",
+                "title": "Applied AI Engineer",
+                "company": "OpenAI",
+                "location": "Delhi, India, Mumbai, India, Bangalore - Remote (Remote)",
+                "posted": "2026-12-03",
+                "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
+                "skills_asked": [
+                  "python",
+                  "javascript",
+                  "typescript",
+                  "machine learning",
+                  "agents",
+                  "observability"
+                ],
+                "years_mentioned": [],
+                "description": "About the Team\n\nOpenAI’s Applied AI Engineering team helps organizations turn frontier AI capabilities into safe, reliable, and high-impact production systems. We work with customer executives, product and engineering teams, security leaders, and transformation teams to identify valuable opportunities, accelerate technical implementation, and scale what works. Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. We turn lessons from these deployments into better products and reusable patterns for customers everywhere.\n\n \n\nAbout the Role\n\nAs an Applied AI Engineer you will partner directly with leading organizations to design, build, and deploy AI systems that deliver measurable business outcomes. You will combine deep technical judgment, hands-on engineering, and customer leadership to take ambitious ideas from use-case selection and architecture through prototyping, evaluation, production launch, and scale. You will write and debug code, build evaluation systems, resolve complex integrations, and guide decisions involving model behavior, reliability, latency, cost, safety, security, governance, and operational readiness. Success is measured by production systems, sustained adoption, and meaningful customer impact—not simply activity or successful demonstrations. This is a rare opportunity to work on consequential real-world deployments at the frontier of AI while directly influencing how OpenAI’s products evolve.\n\n\n\nThis role can be based in Mumbai or Bangalore. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees\n\n\n\nIn this role, you will:\n\n - Partner directly with enterprise customers to identify high-value opportunities and translate them into technical architectures, implementation plans, evaluation strategies, and measurable success criteria.\n\n - Design, build, and deploy AI systems that solve important customer problems and produce measurable business outcomes.\n\n - Work hands-on in code to build prototypes, evaluation harnesses, reference implementations, integrations, and production accelerators.\n\n - Make sound technical decisions across models, agents, retrieval, tools, data, reliability, observability, latency, cost, safety, security, and governance.\n\n - Diagnose complex implementation challenges, reproduce failures, test hypotheses, and drive blockers toward resolution.\n\n - Help customers progress from promising prototypes to reliable production systems, sustained adoption, and scaled impact.\n\n - Partner closely with customer engineering teams and OpenAI Product, Research, Engineering, Security, and go-to-market teams, translating deployment experience into high-signal product feedback.\n\n - Create reusable architectures, tooling, playbooks, and technical guidance that accelerate future enterprise deployments.\n\n \n\nYou’ll thrive in this role if you:\n\n - Have a demonstrated track record of designing, building, and delivering AI or machine-learning systems in enterprise environments, including taking systems from prototype to production. Relevant backgrounds may include applied AI or ML engineering, forward-deployed engineering, software engineering, customer engineering, solutions architecture, or technical consulting.\n\n - Can point to substantial personal contributions in code, architecture, evaluation, debugging, or production engineering—not only program or stakeholder management.\n\n - Are highly proficient in Python and comfortable working across an AI application stack; experience with JavaScript, TypeScript, or another relevant language is valuable.\n\n - Understand how to evaluate AI systems systematically using representative data, graders, production signals, and human judgment.\n\n - Have navigated enterprise production requirements such as integrations, reliability, observability, securi"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "at": "2026-12-25T15:36:34.120Z"
+  },
+  {
+    "type": "thought",
+    "iteration": 4,
+    "text": "**Strategic Job Selection and Storage**\n\nI need to ensure that the user's explicit preference is properly acted upon. Since the user specifically requested that the best option—designated as J2—be saved, my immediate next step is to execute the `save_job` function for this specific selection to fulfill their requirement accurately.",
+    "at": "2026-12-25T15:37:00.638Z"
+  },
+  {
+    "type": "says",
+    "iteration": 4,
+    "text": "I will save this job to your shortlist with a note on why it's a strong fit.",
+    "at": "2026-12-25T15:37:00.638Z"
+  },
+  {
+    "type": "tool_call",
+    "iteration": 4,
+    "name": "save_job",
+    "args": {
+      "job_id": "J2",
+      "note": "Top matching AI engineer role in India focusing on applied AI deployments with a 33% CV score match."
+    },
+    "at": "2026-12-25T15:37:00.638Z"
+  },
+  {
+    "type": "tool_result",
+    "iteration": 4,
+    "name": "save_job",
+    "result": {
+      "status": "saved",
+      "title": "Applied AI Engineer",
+      "company": "OpenAI",
+      "total_saved": 1
+    },
+    "at": "2026-12-25T15:37:00.641Z"
+  },
+  {
+    "type": "llm_call",
+    "iteration": 5,
+    "messagesSent": 9,
+    "request": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Find AI engineer jobs in India at Anthropic, OpenAI, Databricks, Sarvam AI and LangChain. Score them against my CV, read the best one and save it."
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Strategic Search Initiation**\n\nI need to begin by searching for open \"AI engineer\" positions in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to build our target list for CV matching.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will search for AI engineer openings in India across Anthropic, OpenAI, Databricks, Sarvam AI, and LangChain to see what's currently available."
+          },
+          {
+            "functionCall": {
+              "name": "search_jobs",
+              "args": {
+                "country": "India",
+                "role": "AI engineer",
+                "companies": [
+                  "Anthropic",
+                  "OpenAI",
+                  "Databricks",
+                  "Sarvam AI",
+                  "LangChain"
+                ]
+              },
+              "id": "call_6734545109923825381"
+            },
+            "thoughtSignature": "EsMFCsAFAVjVB3tDLFSNawBc/vi844xnLU4mGAACcxpRlx6ZBDm1O5ROtq/q9U+pNG9Vger7k8ztZunsaiGAMnQG63YLLDt656EzScZQwOx6FXgaRrZ1e/ycUvp3aWr9YIBnEQalXJzo3OwcJ58mvPwNL9m41Y2bAGUA/lbFNLoVArFX7cxJD7jhs7ZvdlLa7fpOsRMUvyytXDw8aLe+s7vPEviiXkLbd7fP6ZBqiuBnOeKfYHR4bmghpSAszmGbo7xhBgMeVJTnoDKyIgdJ+7HKHg75do28gSOtacJ7KjCQzOUP3RZzjaPI0x5qI5PRJJZ4ViM9u5cxf00GF4sLu6g6QXdGjdIZt1ZYjgvu+FrpfTFUIPATcNwzvKJ0H/FI0o/NPGS7dfqv+BxpdzlE+hsRo9ZNFYZg9HRkjf/WJuVg3CXwlMMDHK8Ag1xJSzLlkt/feR2PX0Xws21cei/y6MZ8tUU7T7c521LDsbTN+tp214wkFOymuNZVIyv7LowCtdj8C/cpGZO8PomxRIVKuLYSUj+weh9D1rSbnfyJkrIV8XYuYWzjme8DdsM3HQv8WFbbulFiFqBhvGBT4Dx97Xd/r2yUqmmqGM9EMxvqxHa0M9hM99FMg3FHSG+TM6isaqDq99cAGpx1okVWlHyxR7iRg5wvtQg7fHXOXiVJLZkVHW4YlTG7A5B0t3WAN9j97hdMQpratiJEaz+Ek1LohaB8OYZk65Q534vG6l1OsC0phl2f4EJQXioP7y3/in3GVnuBaR015l4YUYgVpNlK5FczzhEk8IV5GOgiI5Qfr055Qr6ug3PVY9uIElWbKmWuu4KMQtUBCNMFYFEB6qlNBT5ktzp6deHVehecidkJ+HNkk6Xo+6wiQ2CGib+AS4vfKUdBlBGZ/Nq7Z4vYreiwl021jMxwKVsE1nosgEmTDqs3ZArOyFc="
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_6734545109923825381",
+              "name": "search_jobs",
+              "response": {
+                "companies_searched": 5,
+                "openings_checked": 2479,
+                "matching_openings": 8,
+                "matches_per_company": {
+                  "Databricks": 4,
+                  "Sarvam AI": 3,
+                  "OpenAI": 1
+                },
+                "jobs_listed_below": 8,
+                "jobs": [
+                  {
+                    "job_id": "J1",
+                    "title": "AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2026-12-11",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
+                  },
+                  {
+                    "job_id": "J2",
+                    "title": "Applied AI Engineer",
+                    "company": "OpenAI",
+                    "location": "Delhi, India, Mumbai, India, Bangalore - Remote (Remote)",
+                    "posted": "2026-12-03",
+                    "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a"
+                  },
+                  {
+                    "job_id": "J3",
+                    "title": "Software Development Engineer 3, AI & Application Security",
+                    "company": "Sarvam AI",
+                    "location": "Bengaluru",
+                    "posted": "2026-12-02",
+                    "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91"
+                  },
+                  {
+                    "job_id": "J4",
+                    "title": "Evergreen - AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "location": "Mumbai, India",
+                    "posted": "2026-12-11",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
+                  },
+                  {
+                    "job_id": "J5",
+                    "title": "Platform Engineer, AI Infrastructure",
+                    "company": "Sarvam AI",
+                    "location": "Bengaluru, Chennai",
+                    "posted": "2026-06-29",
+                    "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2"
+                  },
+                  {
+                    "job_id": "J6",
+                    "title": "Staff Software Engineer- Databricks AI",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2026-11-02",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002"
+                  },
+                  {
+                    "job_id": "J7",
+                    "title": "Machine Learning Operations Engineer",
+                    "company": "Sarvam AI",
+                    "location": "Delhi",
+                    "posted": "2026-04-17",
+                    "url": "https://jobs.ashbyhq.com/sarvam/e7f783e8-6378-4158-97d5-48a397a91698"
+                  },
+                  {
+                    "job_id": "J8",
+                    "title": "Senior ML & AI Technical Solutions Engineer ",
+                    "company": "Databricks",
+                    "location": "Bengaluru, India",
+                    "posted": "2025-02-05",
+                    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Evaluating and Processing My Job Options**\n\nI need to process a total of eight jobs, labeled J1 through J8. Based on the user's instructions, my objective is to systematically score each of these positions against their CV using the `match_cv` tool. Once I have the scores, I will identify the highest-ranking job, thoroughly read through the details of that best-matching position, and finally save it for the user.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will match the found jobs against your CV to evaluate which ones are the best fit."
+          },
+          {
+            "functionCall": {
+              "name": "match_cv",
+              "args": {
+                "job_ids": [
+                  "J1",
+                  "J2",
+                  "J3",
+                  "J4",
+                  "J5",
+                  "J6",
+                  "J7",
+                  "J8"
+                ]
+              },
+              "id": "call_13775522948330795293"
+            },
+            "thoughtSignature": "EsoCCscCAVjVB3uDTzfLrlFOBZjX5icFrxbLD7r0LFOAsL82kYnSMEEOeTYDoDTxRm4U2oXB9XhzVG+Y82HJAE4KCivNviV6T3xUYLd3Hyjiyfdnfcnfb/qxqg/hQ5xrfnqQXHjJhmcXL1EEi2OlctOTvsqprm/RWvkORztPwMLT4BhKONDPq5cNAx5gtRaY4G/qkHH8QHA1WlSDIvSEiWmIx/M/YanILYfobn9rRAiAm9eMZrhKuhmI0sTgMmdVfLraFXag+4aQtj9sVc/FtHvbc7dKAyCysz83t8+eh5yUP37JExYe6/z13n8w9nStmx54Wl3y3h/5Zopo9F3VAqhGBZu3wlMLgHInzGw+OVCDEtC7Zi9t8/R26WKGg4eRYItSEn9Zpb9NvfIDpk4WYhpGKdPqVQwzzw1O1gTBYMyQmdEdWPklcFO8VU4e"
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_13775522948330795293",
+              "name": "match_cv",
+              "response": {
+                "results": [
+                  {
+                    "job_id": "J2",
+                    "title": "Applied AI Engineer",
+                    "company": "OpenAI",
+                    "score": 33,
+                    "matched_skills": [
+                      "python",
+                      "javascript"
+                    ],
+                    "missing_skills": [
+                      "typescript",
+                      "machine learning",
+                      "agents",
+                      "observability"
+                    ]
+                  },
+                  {
+                    "job_id": "J3",
+                    "title": "Software Development Engineer 3, AI & Application Security",
+                    "company": "Sarvam AI",
+                    "score": 27,
+                    "matched_skills": [
+                      "python",
+                      "java",
+                      "llm"
+                    ],
+                    "missing_skills": [
+                      "typescript",
+                      "machine learning",
+                      "rag",
+                      "fine-tuning",
+                      "agents",
+                      "mcp",
+                      "evals",
+                      "cybersecurity"
+                    ]
+                  },
+                  {
+                    "job_id": "J7",
+                    "title": "Machine Learning Operations Engineer",
+                    "company": "Sarvam AI",
+                    "score": 25,
+                    "matched_skills": [
+                      "python",
+                      "llm",
+                      "docker"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "fine-tuning",
+                      "mlops",
+                      "data pipelines",
+                      "kubernetes",
+                      "ci/cd",
+                      "observability",
+                      "a/b testing",
+                      "ux"
+                    ]
+                  },
+                  {
+                    "job_id": "J6",
+                    "title": "Staff Software Engineer- Databricks AI",
+                    "company": "Databricks",
+                    "score": 21,
+                    "matched_skills": [
+                      "java",
+                      "llm",
+                      "docker"
+                    ],
+                    "missing_skills": [
+                      "scala",
+                      "machine learning",
+                      "agents",
+                      "mlops",
+                      "databricks",
+                      "distributed systems",
+                      "system design",
+                      "aws",
+                      "gcp",
+                      "azure",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "job_id": "J8",
+                    "title": "Senior ML & AI Technical Solutions Engineer ",
+                    "company": "Databricks",
+                    "score": 20,
+                    "matched_skills": [
+                      "python",
+                      "java",
+                      "generative ai",
+                      "llm",
+                      "prompt engineering"
+                    ],
+                    "missing_skills": [
+                      "scala",
+                      "machine learning",
+                      "deep learning",
+                      "nlp",
+                      "rag",
+                      "agents",
+                      "langchain",
+                      "langgraph",
+                      "mcp",
+                      "embeddings",
+                      "mlops",
+                      "spark",
+                      "databricks",
+                      "data engineering",
+                      "data pipelines",
+                      "distributed systems",
+                      "aws",
+                      "gcp",
+                      "azure",
+                      "observability"
+                    ]
+                  },
+                  {
+                    "job_id": "J5",
+                    "title": "Platform Engineer, AI Infrastructure",
+                    "company": "Sarvam AI",
+                    "score": 17,
+                    "matched_skills": [
+                      "python"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "fine-tuning",
+                      "kubernetes",
+                      "terraform",
+                      "observability"
+                    ]
+                  },
+                  {
+                    "job_id": "J1",
+                    "title": "AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "score": 11,
+                    "matched_skills": [
+                      "generative ai",
+                      "llm"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "rag",
+                      "fine-tuning",
+                      "agents",
+                      "langchain",
+                      "transformers",
+                      "pytorch",
+                      "scikit-learn",
+                      "pandas",
+                      "mlops",
+                      "statistics",
+                      "data science",
+                      "spark",
+                      "databricks",
+                      "aws",
+                      "gcp",
+                      "azure"
+                    ]
+                  },
+                  {
+                    "job_id": "J4",
+                    "title": "Evergreen - AI Engineer, AI FDE",
+                    "company": "Databricks",
+                    "score": 6,
+                    "matched_skills": [
+                      "generative ai"
+                    ],
+                    "missing_skills": [
+                      "machine learning",
+                      "rag",
+                      "fine-tuning",
+                      "agents",
+                      "langchain",
+                      "transformers",
+                      "pytorch",
+                      "scikit-learn",
+                      "pandas",
+                      "statistics",
+                      "data science",
+                      "spark",
+                      "databricks",
+                      "aws",
+                      "gcp",
+                      "azure"
+                    ]
+                  }
+                ],
+                "missing_skill_counts": {
+                  "machine learning": 8,
+                  "agents": 6,
+                  "fine-tuning": 5,
+                  "observability": 4,
+                  "rag": 4,
+                  "mlops": 4,
+                  "databricks": 4,
+                  "aws": 4,
+                  "gcp": 4,
+                  "azure": 4,
+                  "kubernetes": 3,
+                  "langchain": 3,
+                  "spark": 3,
+                  "typescript": 2,
+                  "mcp": 2,
+                  "data pipelines": 2,
+                  "scala": 2,
+                  "distributed systems": 2,
+                  "transformers": 2,
+                  "pytorch": 2,
+                  "scikit-learn": 2,
+                  "pandas": 2,
+                  "statistics": 2,
+                  "data science": 2,
+                  "evals": 1,
+                  "cybersecurity": 1,
+                  "ci/cd": 1,
+                  "a/b testing": 1,
+                  "ux": 1,
+                  "system design": 1,
+                  "deep learning": 1,
+                  "nlp": 1,
+                  "langgraph": 1,
+                  "embeddings": 1,
+                  "data engineering": 1,
+                  "terraform": 1
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Analyzing the Top-Scoring Job Opportunity**\n\nSince job J2 (OpenAI - Applied AI Engineer) has achieved the highest score of 33, I am prioritizing it for a closer review per your instructions. I will now retrieve the full details for J2 so we can examine them and save the information accordingly.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will read the job details for the highest-scoring job (J2 at OpenAI) to review its requirements."
+          },
+          {
+            "functionCall": {
+              "name": "get_job_details",
+              "args": {
+                "job_id": "J2"
+              },
+              "id": "call_3548359460512123300"
+            },
+            "thoughtSignature": "EskCCsYCAVjVB3vy1yK00sbbwq74x1BWq3Ttw/QFf1KvVabOmnFNPqTKXACconkXt0KciGnm/8BepvfM49q1yRm3bx3tC5In8bAc3OYcxweMDIp6jw86+ZSzxGY6LAjtdDphKihXgTD3ht2zlhl7NEhCdDNndOIDe91kWdk6qxjscjCE5VD1CQB0L/XYaqRmLzV98DyRdN8RD51bym2BdHjcExg5D3a7GogYwkKjbc4z67JiStFI6HdszIrYBnMRx4Z9YxQlcWzUSSYRVw0RUTEwPWdYZeGCdVm4Ca1FYRZBgFk8j8bWFNDny9ynlt80JqjQ6tC+5RowlQGYbQrXf6CR9raPkBNhw/ZSfFIO/105TGLb6BAog+7KpdTmDVwMp7ExfHVmTxKeRFi9PBz66Nw2ZgunSim/Fig/6aHCFhcSSahtRBsde3vosnk="
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_3548359460512123300",
+              "name": "get_job_details",
+              "response": {
+                "job_id": "J2",
+                "title": "Applied AI Engineer",
+                "company": "OpenAI",
+                "location": "Delhi, India, Mumbai, India, Bangalore - Remote (Remote)",
+                "posted": "2026-12-03",
+                "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
+                "skills_asked": [
+                  "python",
+                  "javascript",
+                  "typescript",
+                  "machine learning",
+                  "agents",
+                  "observability"
+                ],
+                "years_mentioned": [],
+                "description": "About the Team\n\nOpenAI’s Applied AI Engineering team helps organizations turn frontier AI capabilities into safe, reliable, and high-impact production systems. We work with customer executives, product and engineering teams, security leaders, and transformation teams to identify valuable opportunities, accelerate technical implementation, and scale what works. Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. We turn lessons from these deployments into better products and reusable patterns for customers everywhere.\n\n \n\nAbout the Role\n\nAs an Applied AI Engineer you will partner directly with leading organizations to design, build, and deploy AI systems that deliver measurable business outcomes. You will combine deep technical judgment, hands-on engineering, and customer leadership to take ambitious ideas from use-case selection and architecture through prototyping, evaluation, production launch, and scale. You will write and debug code, build evaluation systems, resolve complex integrations, and guide decisions involving model behavior, reliability, latency, cost, safety, security, governance, and operational readiness. Success is measured by production systems, sustained adoption, and meaningful customer impact—not simply activity or successful demonstrations. This is a rare opportunity to work on consequential real-world deployments at the frontier of AI while directly influencing how OpenAI’s products evolve.\n\n\n\nThis role can be based in Mumbai or Bangalore. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees\n\n\n\nIn this role, you will:\n\n - Partner directly with enterprise customers to identify high-value opportunities and translate them into technical architectures, implementation plans, evaluation strategies, and measurable success criteria.\n\n - Design, build, and deploy AI systems that solve important customer problems and produce measurable business outcomes.\n\n - Work hands-on in code to build prototypes, evaluation harnesses, reference implementations, integrations, and production accelerators.\n\n - Make sound technical decisions across models, agents, retrieval, tools, data, reliability, observability, latency, cost, safety, security, and governance.\n\n - Diagnose complex implementation challenges, reproduce failures, test hypotheses, and drive blockers toward resolution.\n\n - Help customers progress from promising prototypes to reliable production systems, sustained adoption, and scaled impact.\n\n - Partner closely with customer engineering teams and OpenAI Product, Research, Engineering, Security, and go-to-market teams, translating deployment experience into high-signal product feedback.\n\n - Create reusable architectures, tooling, playbooks, and technical guidance that accelerate future enterprise deployments.\n\n \n\nYou’ll thrive in this role if you:\n\n - Have a demonstrated track record of designing, building, and delivering AI or machine-learning systems in enterprise environments, including taking systems from prototype to production. Relevant backgrounds may include applied AI or ML engineering, forward-deployed engineering, software engineering, customer engineering, solutions architecture, or technical consulting.\n\n - Can point to substantial personal contributions in code, architecture, evaluation, debugging, or production engineering—not only program or stakeholder management.\n\n - Are highly proficient in Python and comfortable working across an AI application stack; experience with JavaScript, TypeScript, or another relevant language is valuable.\n\n - Understand how to evaluate AI systems systematically using representative data, graders, production signals, and human judgment.\n\n - Have navigated enterprise production requirements such as integrations, reliability, observability, securi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "role": "model",
+        "parts": [
+          {
+            "text": "**Strategic Job Selection and Storage**\n\nI need to ensure that the user's explicit preference is properly acted upon. Since the user specifically requested that the best option—designated as J2—be saved, my immediate next step is to execute the `save_job` function for this specific selection to fulfill their requirement accurately.\n\n",
+            "thought": true
+          },
+          {
+            "text": "I will save this job to your shortlist with a note on why it's a strong fit."
+          },
+          {
+            "functionCall": {
+              "name": "save_job",
+              "args": {
+                "job_id": "J2",
+                "note": "Top matching AI engineer role in India focusing on applied AI deployments with a 33% CV score match."
+              },
+              "id": "call_12283440914180066265"
+            },
+            "thoughtSignature": "EuwBCukBAVjVB3sk2mLF8cTJ7qNlL2Ze5FYxVYZRDA9IgeNg2nGAPzrvO0co8zg7cC6xQwIphVs+SNm2EaYsk9cUTVpTBMNAAg0Y3oeYd6Bi0dZcez2fqkZ8pWX63aeI3Hgmap6TiULxDFTUfN/2w1VDPmughMp4y98EDZLGy43AXPb40oDQbRxLfEW1BcC0H4VyoLjprGY/PGVqeaS2boxU8FU1PNXmknzUxoiYTuZwGxz5F5VTXV0/alBtHwprVuUZyrPBCFvSWBq61gmEKlOC6VUES/lg1utpY9vdQLTMq5n6YqeJgRSXZ/cb7SI="
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_12283440914180066265",
+              "name": "save_job",
+              "response": {
+                "status": "saved",
+                "title": "Applied AI Engineer",
+                "company": "OpenAI",
+                "total_saved": 1
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "at": "2026-12-25T15:37:00.641Z"
+  },
+  {
+    "type": "thought",
+    "iteration": 5,
+    "text": "**Wrapping up the job search and finalizing my recommendations**\n\nWith the job successfully saved, I need to provide a concise final response as instructed. I will list the recommended jobs—highlighting the top match that I thoroughly reviewed and saved—and ensure each entry includes the company, job title, location, direct link, and its corresponding CV score. Now that my work using the tools is complete, I will present these final findings clearly and directly to the user.",
+    "at": "2026-12-25T15:37:03.486Z"
+  },
+  {
+    "type": "final",
+    "iteration": 5,
+    "text": "I have found and evaluated the AI engineer openings in India across your selected companies. The top match is **OpenAI's Applied AI Engineer** position, which I have reviewed and saved to your shortlist.\n\n### Recommended Job:\n* **Company:** OpenAI\n* **Title:** Applied AI Engineer\n* **Location:** Delhi, India, Mumbai, India, Bangalore - Remote\n* **CV Score:** 33%\n* **Link:** [View Job Posting](https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a)\n\n### Other Scored Openings:\n* **Sarvam AI** — Software Development Engineer 3, AI & Application Security (Bengaluru) | CV Score: 27% | [Link](https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91)\n* **Sarvam AI** — Machine Learning Operations Engineer (Delhi) | CV Score: 25% | [Link](https://jobs.ashbyhq.com/sarvam/e7f783e8-6378-4158-97d5-48a397a91698)\n* **Databricks** — Staff Software Engineer- Databricks AI (Bengaluru, India) | CV Score: 21% | [Link](https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002)\n* **Databricks** — Senior ML & AI Technical Solutions Engineer (Bengaluru, India) | CV Score: 20% | [Link](https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002)\n* **Sarvam AI** — Platform Engineer, AI Infrastructure (Bengaluru, Chennai) | CV Score: 17% | [Link](https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2)\n* **Databricks** — AI Engineer, AI FDE (Bengaluru, India) | CV Score: 11% | [Link](https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002)\n* **Databricks** — Evergreen - AI Engineer, AI FDE (Mumbai, India) | CV Score: 6% | [Link](https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002)",
+    "at": "2026-12-25T15:37:03.487Z"
+  }
+]

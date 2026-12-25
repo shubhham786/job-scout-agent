@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Job Scout Agent</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header>
+    <h1>Job Scout Agent</h1>
+    <button id="newChat" title="Forget this conversation and start again">New chat</button>
+    <button id="export" title="Download this conversation as a log">Export log</button>
+  </header>
+
+  <details id="settings">
+    <summary>Settings: API key, model, CV</summary>
+    <label for="apiKey">Gemini API key <a href="https://aistudio.google.com/apikey" target="_blank">get a free key</a></label>
+    <input id="apiKey" type="password" autocomplete="off" placeholder="Stored only in this browser">
+    <label for="model">Model</label>
+    <select id="model">
+      <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (fast)</option>
+      <option value="gemini-3.8-flash">gemini-3.8-flash (smarter, often busy)</option>
+    </select>
+    <label for="cvText">Your CV as text</label>
+    <textarea id="cvText" rows="7" placeholder="Paste your CV here. The text stays in this browser. Only the skills found in it are shared with Gemini."></textarea>
+    <p class="muted" id="cvSkills"></p>
+    <button id="save" class="primary">Save settings</button>
+  </details>
+
+  <details id="lists">
+    <summary id="listsTitle">Saved jobs and alerts</summary>
+    <div id="saved"></div>
+    <div id="alerts"></div>
+  </details>
+
+  <main id="chat" aria-live="polite"></main>
+
+  <form id="ask">
+    <textarea id="question" rows="2" placeholder="Ask for jobs, a CV match or an alert"></textarea>
+    <button id="send" class="primary">Send</button>
+  </form>
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

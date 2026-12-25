@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Job Scout Agent",
+  "version": "1.0.0",
+  "description": "An AI agent that finds live job openings, scores them against your CV, saves the best ones and watches for new ones. Shows every step.",
+  "action": { "default_title": "Open Job Scout Agent" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "permissions": ["sidePanel", "storage", "alarms", "notifications"],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "https://boards-api.greenhouse.io/*",
+    "https://api.lever.co/*",
+    "https://api.ashbyhq.com/*",
+    "https://apply.workable.com/*",
+    "https://api.smartrecruiters.com/*"
+  ]
+}
